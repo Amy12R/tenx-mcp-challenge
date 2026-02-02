@@ -1,0 +1,5 @@
+2026-02-02 16:43:11,542 - app_logger - DEBUG - This is a debug message
+2026-02-02 16:43:11,543 - app_logger - INFO - This is an info message
+2026-02-02 16:43:11,543 - app_logger - WARNING - This is a warning message
+2026-02-02 16:43:11,544 - app_logger - ERROR - This is an error message
+2026-02-02 16:43:11,544 - app_logger - CRITICAL - This is a critical message
